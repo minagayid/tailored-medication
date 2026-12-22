@@ -1,5 +1,7 @@
 # Tailored Medication
 
+[Explore implemented checks](#what-is-implemented) · [Read limitations](#current-boundary) · [Review safety scope](#scope-and-safety)
+
 A safety-first, research-oriented foundation for clinician-supervised precision-medication research. The runnable Phase 1 core reconciles medication-product and molecular-entity data without autonomous prescribing, novel-drug release, or unsupervised manufacturing.
 
 ## What is implemented
