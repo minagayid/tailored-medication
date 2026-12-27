@@ -4,6 +4,10 @@
 
 A safety-first, research-oriented foundation for clinician-supervised precision-medication research. The runnable Phase 1 core reconciles medication-product and molecular-entity data without autonomous prescribing, novel-drug release, or unsupervised manufacturing.
 
+![Tailored Medication quick reference showing how to follow a source record](docs/previews/quick-reference.jpg)
+
+*Quick reference · Save [the interactive guide](docs/previews/guide.html) and open it locally to copy the example. Follow the setup steps below first.*
+
 ## Trace one field to its source
 
 ```mermaid
