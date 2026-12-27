@@ -4,6 +4,18 @@
 
 A safety-first, research-oriented foundation for clinician-supervised precision-medication research. The runnable Phase 1 core reconciles medication-product and molecular-entity data without autonomous prescribing, novel-drug release, or unsupervised manufacturing.
 
+## Trace one field to its source
+
+```mermaid
+flowchart LR
+    A["Fixture"] --> B["Record matching"] --> C["Source evidence"]
+    B --> D["Review queue"]
+    style A fill:#16324f,stroke:#16324f,color:#fff
+    style C fill:#d1fae5,stroke:#0f766e,color:#134e4a
+```
+
+Run `node scripts/resolve.mjs fixtures/aspirin.json` after setup. Pick one returned field and inspect its provenance. Check how the record distinguishes a product from its molecular entity. Use the fixture only for data review.
+
 ## What is implemented
 
 - A canonical record that keeps clinical products separate from molecular entities.
